@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 18: Mini Project: Accessible Student Admission Page</title>
+</head>
+<body>
+<h1 align="center" style="background-color:navy; color:white; padding:20px;">
+    ABC College Admission 2026</h1>
+    <h2 style="text-align: center;">Courses and Fees</h2>
+    <table align="center" border="1" cellspacing="0" cellpadding="10" width="60%">
+        <caption align="center">Available Courses</caption>
+    <tr style="background-color: lightsteelblue;">
+    <th>Courses</th>
+    <th>Seats</th>
+    <th>Fees</th>
+    </tr>
+    <tr>
+        <td>B.Tech CSE</td>
+        <td>120</td>
+    <td>&#8377 90,000</td>
+    </tr>
+    <tr>
+        <td>BCA</td>
+        <td>60</td>
+        <td>&#8377 45,000</td>
+    </tr>
+    </table>
+<form action="submit.php" method="post">
+    <fieldset style="width: 75%; margin: auto;">
+        <legend>Application Form</legend>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+        <label for="Course">Course:</label><br>
+        <select>
+            <option>B.Tech CSE</option>
+            <option>B.Tech CSE/IT</option>
+            <option>B.Tech CSE/DS</option>
+            <option>B.Tech CSE/AIML</option>
+            <option>BCA</option>
+        </select><br><br>
+        <label for="statement">Statement:</label><br>
+        <textarea id="statement" rows="5" cols="40"></textarea><br><br>
+        <input type="submit" value="Apply">
+    </fieldset>
+</form>
+<h4 align="center" style="background-color: navy; color: white; padding: 8px;">
+ &copy; 2026 ABC College   
+</h4>
+</body>
+</html>
